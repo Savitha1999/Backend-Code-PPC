@@ -1,0 +1,7 @@
+.env
+config/serviceAccountKey.json
+node_modules/
+uploads/
+dist/
+build/
+*.log
